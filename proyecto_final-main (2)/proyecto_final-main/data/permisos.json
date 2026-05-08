@@ -1,0 +1,14 @@
+[
+    {
+        "id_permiso": 1,
+        "id_empleado": 1,
+        "id_tipo_permiso": 1,
+        "fecha_desde": "02/04/2026",
+        "fecha_hasta": "03/05/2027",
+        "tipo": "D",
+        "tiempo": 5.0,
+        "valor_hora": 0.8333,
+        "remunerado": "S",
+        "descuento": 0.0
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "id_empleado": 2,
+        "nombre": "Rey",
+        "cedula": "0957160740",
+        "sueldo": 200.0,
+        "valor_hora": 0.8333
+    }
+]
